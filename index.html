@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>دليل فعاليات الجامعة الافتراضية SVU</title>
+  <meta name="description" content="دليل فعاليات الجامعة الافتراضية SVU - اكتشف الفعاليات البارزة، تصفح حسب التصنيف، وتابع أحدث الأنشطة." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet" integrity="sha384-pQ5Hqqe6SXtR6c0l0L4J9f7D7O7v8G2m7n8RZzX2h0r7mQ7Q9P1k7fUuP5Qz6M7Q" crossorigin="anonymous">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="svu-container">
+      <nav class="navbar navbar-expand-lg svu-navbar navbar-light">
+        <a class="navbar-brand brand-wrap fw-bold" href="index.html">
+          <span aria-hidden="true" class="fs-4">🎓</span>
+          <span class="brand-title">دليل فعاليات SVU</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="تبديل القائمة">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+            <li class="nav-item"><a class="nav-link active" href="index.html">الرئيسية</a></li>
+            <li class="nav-item"><a class="nav-link" href="events.html">الفعاليات</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">عن الدليل</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">اتصل بنا</a></li>
+          </ul>
+
+          <button id="darkModeToggle" class="theme-toggle-btn ms-lg-3 mt-2 mt-lg-0" type="button" aria-label="تبديل الوضع الليلي">
+            <span class="theme-icon" aria-hidden="true">🌙</span>
+            <span class="theme-text">الوضع الليلي</span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-padding">
+      <div class="svu-container">
+        <div class="page-hero mb-4">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+              <span class="badge text-bg-warning text-dark mb-3 px-3 py-2">فعاليات بارزة هذا الأسبوع</span>
+              <h1 class="display-6 mb-3">مرحباً بك في دليل فعاليات الجامعة الافتراضية SVU</h1>
+              <p class="lead mb-0">تابع أحدث الأنشطة الجامعية، وتصفح الفعاليات بحسب اهتماماتك، واكتشف ما يستحق الحضور هذا الأسبوع.</p>
+            </div>
+            <div class="col-lg-4 text-lg-start">
+              <a href="#latest-events" class="btn btn-light btn-lg fw-bold">استعرض الفعاليات</a>
+            </div>
+          </div>
+        </div>
+
+        <div id="featuredEventsCarousel" class="carousel slide shadow rounded-4 overflow-hidden" data-bs-ride="carousel">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#featuredEventsCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="الشريحة الأولى"></button>
+            <button type="button" data-bs-target="#featuredEventsCarousel" data-bs-slide-to="1" aria-label="الشريحة الثانية"></button>
+            <button type="button" data-bs-target="#featuredEventsCarousel" data-bs-slide-to="2" aria-label="الشريحة الثالثة"></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="assets/img/ورشة إعداد السيرة الأكاديمية لطلاب SVU.png" class="d-block w-100" alt="ورشة عمل جامعية">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 rounded-4 p-3 p-md-4">
+                <h2 class="h3 fw-bold">ورشة إعداد السيرة الأكاديمية</h2>
+                <p class="mb-2">السبت 10 مايو 2026</p>
+                <a href="event.html?event=research-workshop" class="btn btn-warning fw-bold">اعرف المزيد</a>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="assets/img/ندوة إدارة الوقت للطلاب.png" class="d-block w-100" alt="ندوة جامعية">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 rounded-4 p-3 p-md-4">
+                <h2 class="h3 fw-bold">ندوة حول التعلم في الجامعة الافتراضية</h2>
+                <p class="mb-2">الأحد 11 مايو 2026</p>
+                <a href="event.html?event=study-seminar" class="btn btn-warning fw-bold">اعرف المزيد</a>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="assets/img/حفل تخرج الدفعة الجديدة.png" class="d-block w-100" alt="حفل تخرج جامعي">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 rounded-4 p-3 p-md-4">
+                <h2 class="h3 fw-bold">حفل تخرج الدفعة الجديدة</h2>
+                <p class="mb-2">الثلاثاء 13 مايو 2026</p>
+                <a href="event.html?event=graduation-ceremony" class="btn btn-warning fw-bold">اعرف المزيد</a>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#featuredEventsCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">السابق</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#featuredEventsCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">التالي</span>
+          </button>
+        </div>
+      </div>    
+    </section>
+
+    <section class="section-padding pt-0">
+      <div class="svu-container">
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-3">
+          <div>
+            <span class="badge text-bg-primary mb-2">تصفّح حسب التصنيف</span>
+            <h2 class="h3 mb-0">تصفّح حسب التصنيف</h2>
+          </div>
+          <p class="text-muted-svu mb-0">اضغط على أي تصنيف للانتقال إلى أحدث الفعاليات مع فلترة المحتوى.</p>
+        </div>
+
+        <div class="d-flex flex-wrap gap-2">
+          <button class="btn category-filter-btn category-badge active" type="button" data-filter="ورشة عمل" aria-label="تصفية ورشات العمل">ورشة عمل 🛠️</button>
+          <button class="btn category-filter-btn category-badge" type="button" data-filter="ندوة" aria-label="تصفية الندوات">ندوة 🎤</button>
+          <button class="btn category-filter-btn category-badge" type="button" data-filter="مسابقة" aria-label="تصفية المسابقات">مسابقة 🏆</button>
+          <button class="btn category-filter-btn category-badge" type="button" data-filter="تخرج" aria-label="تصفية حفلات التخرج">تخرج 🎓</button>
+          <button class="btn category-filter-btn category-badge" type="button" data-filter="افتتاح" aria-label="تصفية الافتتاحات">افتتاح 📍</button>
+          <button class="btn category-filter-btn category-badge" type="button" data-filter="لقاء أكاديمي" aria-label="تصفية اللقاءات الأكاديمية">لقاء أكاديمي 📚</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding pt-0" id="latest-events">
+      <div class="svu-container">
+        <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-4">
+          <div>
+            <span class="badge text-bg-success mb-2">الأكثر نشاطاً</span>
+            <h2 class="h3 mb-0">أحدث الفعاليات</h2>
+          </div>
+          <p class="text-muted-svu mb-0">فعاليات مختارة من الحياة الجامعية الحالية.</p>
+        </div>
+
+          <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+          <div class="col event-card" data-category="ورشة عمل" aria-label="ورشة عمل: إعداد السيرة الأكاديمية">
+            <article class="card h-100 shadow-sm border-0">
+              <img src="assets/img/ورشة إعداد السيرة الأكاديمية لطلاب SVU.png" class="card-img-top" alt="ورشة عمل جامعية">
+              <div class="card-body d-flex flex-column">
+                <div class="mb-3">
+                  <span class="badge text-bg-primary">ورشة عمل</span>
+                </div>
+                <h3 class="h5 card-title">ورشة إعداد السيرة الأكاديمية</h3>
+                <p class="mb-2 text-muted-svu">📅 12 مايو 2026 | 📍 مركز التدريب الطلابي</p>
+                <p class="card-text event-description">ورشة عملية لمساعدة الطلاب على كتابة سيرة أكاديمية واضحة وتجهيز ملفهم المهني بما يناسب الفرص العلمية والوظيفية.</p>
+                <div class="mt-auto pt-2">
+                  <a href="event.html?event=research-workshop" class="btn btn-outline-primary w-100 fw-bold">التفاصيل</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+            <div class="col event-card" data-category="مسابقة" aria-label="مسابقة طلابية في البرمجة">
+            <article class="card h-100 shadow-sm border-0">
+              <img src="assets/img/مسابقة حل المشكلات البرمجية.png" class="card-img-top" alt="مسابقة طلابية">
+              <div class="card-body d-flex flex-column">
+                <div class="mb-3">
+                  <span class="badge text-bg-success">مسابقة</span>
+                </div>
+                <h3 class="h5 card-title">مسابقة البرمجة السريعة</h3>
+                <p class="mb-2 text-muted-svu">📅 13 مايو 2026 | 📍 مختبر الحاسوب</p>
+                <p class="card-text event-description">مسابقة زمنية لحل مسائل برمجية قصيرة تعزز التفكير المنطقي والعمل الجماعي بين طلاب الكليات التقنية.</p>
+                <div class="mt-auto pt-2">
+                  <a href="event.html?event=programming-competition" class="btn btn-outline-primary w-100 fw-bold">التفاصيل</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+            <div class="col event-card" data-category="ندوة" aria-label="ندوة حول التعلم في الجامعة الافتراضية">
+            <article class="card h-100 shadow-sm border-0">
+              <img src="assets/img/ندوة إدارة الوقت للطلاب.png" class="card-img-top" alt="ندوة جامعية">
+              <div class="card-body d-flex flex-column">
+                <div class="mb-3">
+                  <span class="badge text-bg-warning text-dark">ندوة</span>
+                </div>
+                <h3 class="h5 card-title">ندوة حول التعلم الذاتي</h3>
+                <p class="mb-2 text-muted-svu">📅 14 مايو 2026 | 📍 القاعة الرئيسية</p>
+                <p class="card-text event-description">ندوة أكاديمية تشرح استراتيجيات التعلم الذاتي وإدارة الوقت والاستفادة من موارد الجامعة الافتراضية بشكل فعّال.</p>
+                <div class="mt-auto pt-2">
+                  <a href="event.html?event=study-seminar" class="btn btn-outline-primary w-100 fw-bold">التفاصيل</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+            <div class="col event-card" data-category="تخرج" aria-label="حفل تخرج الدفعة الجديدة">
+            <article class="card h-100 shadow-sm border-0">
+              <img src="assets/img/حفل تخرج الدفعة الجديدة.png" class="card-img-top" alt="حفل تخرج">
+              <div class="card-body d-flex flex-column">
+                <div class="mb-3">
+                  <span class="badge text-bg-danger">تخرج</span>
+                </div>
+                <h3 class="h5 card-title">حفل تخرج الدفعة الجديدة</h3>
+                <p class="mb-2 text-muted-svu">📅 15 مايو 2026 | 📍 المسرح الجامعي</p>
+                <p class="card-text event-description">احتفال رسمي لتكريم الخريجين وتوثيق إنجازاتهم الأكاديمية بحضور الكادر التدريسي والأهالي.</p>
+                <div class="mt-auto pt-2">
+                  <a href="event.html?event=graduation-ceremony" class="btn btn-outline-primary w-100 fw-bold">التفاصيل</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+            <div class="col event-card" data-category="افتتاح" aria-label="افتتاح مركز نفاذ جديد في مدينة ما">
+            <article class="card h-100 shadow-sm border-0">
+              <img src="assets/img/افتتاح مركز نفاذ جديد.png" class="card-img-top" alt="افتتاح مركز نفاذ جديد">
+              <div class="card-body d-flex flex-column">
+                <div class="mb-3">
+                  <span class="badge text-bg-info text-dark">افتتاح</span>
+                </div>
+                <h3 class="h5 card-title">افتتاح مركز نفاذ في حمص</h3>
+                <p class="mb-2 text-muted-svu">📅 16 مايو 2026 | 📍 مركز النفاذ - حمص</p>
+                <p class="card-text event-description">دعوة لحضور افتتاح مركز نفاذ جديد يسهّل الوصول إلى خدمات الجامعة الافتراضية للطلاب في المدينة.</p>
+                <div class="mt-auto pt-2">
+                  <a href="event.html?event=new-access-center" class="btn btn-outline-primary w-100 fw-bold">التفاصيل</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+            <div class="col event-card" data-category="لقاء أكاديمي" aria-label="لقاء أكاديمي مع الخريجين">
+            <article class="card h-100 shadow-sm border-0">
+              <img src="assets/img/لقاء مع خريجي SVU.png" class="card-img-top" alt="لقاء أكاديمي">
+              <div class="card-body d-flex flex-column">
+                <div class="mb-3">
+                  <span class="badge text-bg-secondary">لقاء أكاديمي</span>
+                </div>
+                <h3 class="h5 card-title">لقاء مع خريجي SVU</h3>
+                <p class="mb-2 text-muted-svu">📅 17 مايو 2026 | 📍 قاعة النقاشات</p>
+                <p class="card-text event-description">جلسة حوارية مع خريجين يشاركون تجاربهم الأكاديمية والمهنية ونصائحهم للطلاب في سنوات الدراسة الأخيرة.</p>
+                <div class="mt-auto pt-2">
+                  <a href="event.html?event=alumni-meeting" class="btn btn-outline-primary w-100 fw-bold">التفاصيل</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <section>
+        <h5 class="footer-title">معلومات الجامعة</h5>
+        <p class="mb-2">دليل فعاليات SVU منصة عربية تعرض الأنشطة الجامعية واللقاءات الثقافية والطلابية بشكل منظم وسهل التصفح.</p>
+        <a href="https://svuonline.org/ar" target="_blank" rel="noopener noreferrer" class="link-light fw-semibold">الموقع الرسمي للجامعة</a>
+      </section>
+
+      <section>
+        <h5 class="footer-title">روابط التواصل الاجتماعي</h5>
+        <ul class="footer-links flex-column align-items-start gap-2">
+          <li><a href="https://www.facebook.com/SVUOnline" target="_blank" rel="noopener noreferrer" aria-label="Facebook">Facebook</a></li>
+          <li><a href="https://twitter.com/SVUOnline" target="_blank" rel="noopener noreferrer" aria-label="Twitter X">Twitter/X</a></li>
+          <li><a href="https://www.instagram.com/SVUOnline" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a></li>
+          <li><a href="https://www.youtube.com/channel/UCJwPgp0tOp1ZqkzbmDvFSaw" target="_blank" rel="noopener noreferrer" aria-label="YouTube">YouTube</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h5 class="footer-title">تواصل سريع</h5>
+        <p class="mb-2">هل لديك فعالية ترغب بإضافتها؟ أرسل التفاصيل عبر صفحة التواصل وسنراجعها قريباً.</p>
+        <a href="contact.html" class="btn btn-warning fw-bold">اتصل بنا</a>
+      </section>
+
+      <div class="footer-bottom">
+        <p class="mb-0">© 2026 دليل فعاليات SVU</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="scrollTopBtn" type="button" aria-label="العودة إلى الأعلى">↑</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-9ND8M4Y3Pp4Y9m2xK4gYJm1VnB6y3m6K2Z2Q0m3Q8g2Qm7d8Y7Q3D8m6S6Jm9G2G" crossorigin="anonymous"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

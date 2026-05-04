@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تفاصيل الفعالية | دليل فعاليات SVU</title>
+  <meta name="description" content="صفحة تفاصيل فعالية واحدة ضمن دليل فعاليات SVU مع معرض صور وبرنامج تفصيلي ومشاركة وتقويم." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet" integrity="sha384-pQ5Hqqe6SXtR6c0l0L4J9f7D7O7v8G2m7n8RZzX2h0r7mQ7Q9P1k7fUuP5Qz6M7Q" crossorigin="anonymous">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="svu-container">
+      <nav class="navbar navbar-expand-lg svu-navbar navbar-light">
+        <a class="navbar-brand brand-wrap fw-bold" href="index.html">
+          <span aria-hidden="true" class="fs-4">🎓</span>
+          <span class="brand-title">دليل فعاليات SVU</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="تبديل القائمة">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+            <li class="nav-item"><a class="nav-link active" href="events.html">الفعاليات</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">عن الدليل</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">اتصل بنا</a></li>
+          </ul>
+
+          <button id="darkModeToggle" class="theme-toggle-btn ms-lg-3 mt-2 mt-lg-0" type="button" aria-label="تبديل الوضع الليلي">
+            <span class="theme-icon" aria-hidden="true">🌙</span>
+            <span class="theme-text">الوضع الليلي</span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-padding">
+      <div class="svu-container">
+        <div class="position-relative rounded-4 overflow-hidden shadow-lg mb-4">
+          <img id="eventHeroImage" src="assets/img/ورشة إعداد السيرة الأكاديمية لطلاب SVU.png" class="w-100" alt="غلاف الفعالية">
+          <div class="position-absolute top-0 start-0 w-100 h-100" style="background: linear-gradient(90deg, rgba(10,18,32,0.72), rgba(10,18,32,0.22));"></div>
+          <div class="position-absolute top-50 translate-middle-y start-0 end-0 px-3 px-md-5 text-white">
+            <div class="d-flex flex-column gap-2">
+              <span id="eventCategoryBadge" class="badge text-bg-warning text-dark align-self-start px-3 py-2">ورشة عمل</span>
+              <h1 id="eventTitle" class="display-6 fw-bold mb-0">ورشة إعداد السيرة الأكاديمية لطلاب SVU</h1>
+              <p id="eventSubtitle" class="lead mb-0" style="max-width: 42rem;">ورشة عملية تساعد الطلاب على بناء سيرة أكاديمية قوية، وتنظيم ملفهم الدراسي، والاستعداد للفرص القادمة بثقة.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="svu-surface p-3 p-md-4 mb-4">
+          <div class="row g-3 text-center text-md-start">
+            <div class="col-12 col-md-3"><div class="fw-bold text-primary">📅 التاريخ</div><div id="eventDate">25 يونيو 2026</div></div>
+            <div class="col-12 col-md-3"><div class="fw-bold text-primary">⏰ الوقت</div><div id="eventTime">5:00 مساءً</div></div>
+            <div class="col-12 col-md-3"><div class="fw-bold text-primary">📍 المكان</div><div id="eventLocation">دمشق - مركز التدريب الطلابي</div></div>
+            <div class="col-12 col-md-3"><div class="fw-bold text-primary">🎟️ الرسوم</div><div id="eventFee">مجانية</div></div>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-8">
+            <article class="svu-surface p-3 p-md-4 mb-4">
+              <h2 class="h4 mb-3">وصف الفعالية</h2>
+              <p id="eventDescription1">تركز هذه الورشة على تمكين الطلاب من كتابة سيرة أكاديمية احترافية تُظهر إنجازاتهم ومهاراتهم ومسارهم الدراسي بصورة واضحة ومنظمة. سيتم عرض أمثلة عملية ومناقشة الأخطاء الشائعة عند إعداد السيرة للمشاركة في الفرص الجامعية أو المهنية.</p>
+              <p id="eventDescription2" class="mb-0">كما تتضمن الورشة تدريباً على ترتيب المحتوى، وصياغة العبارات الأكاديمية المناسبة، وكيفية تخصيص السيرة حسب الهدف، سواء كان للتدريب العملي أو المنح أو التقديم إلى فعاليات الجامعة.</p>
+            </article>
+
+            
+            <article class="svu-surface p-3 p-md-4">
+              <h2 class="h4 mb-3">البرنامج التفصيلي</h2>
+              <div class="table-responsive">
+                <table class="table table-striped align-middle mb-0">
+                  <thead>
+                    <tr>
+                      <th>الوقت</th>
+                      <th>النشاط</th>
+                      <th>المسؤول</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>04:30 مساءً</td>
+                      <td>استقبال المشاركين والتسجيل</td>
+                      <td>فريق التنظيم الطلابي</td>
+                    </tr>
+                    <tr>
+                      <td>05:00 مساءً</td>
+                      <td>افتتاح الملتقى وكلمة ترحيبية</td>
+                      <td>منسق الفعالية</td>
+                    </tr>
+                    <tr>
+                      <td>05:30 مساءً</td>
+                      <td>تطبيق عملي على كتابة السيرة</td>
+                      <td>المدربة المختصة</td>
+                    </tr>
+                    <tr>
+                      <td>06:15 مساءً</td>
+                      <td>مراجعة نماذج الطلاب</td>
+                      <td>المشاركون</td>
+                    </tr>
+                    <tr>
+                      <td>07:00 مساءً</td>
+                      <td>ختام وتوزيع شهادات المشاركة</td>
+                      <td>إدارة النشاط الطلابي</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-4">
+            <aside class="d-grid gap-4">
+              <div class="card shadow-sm border-0">
+                <div class="card-body">
+                  <h2 class="h5 card-title mb-3">معلومات الفعالية</h2>
+                  <ul class="list-unstyled mb-0 d-grid gap-3">
+                    <li><span class="fw-bold">التاريخ والوقت:</span> 25 يونيو 2026 - 5:00 مساءً</li>
+                    <li><span class="fw-bold">المكان والعنوان:</span> دمشق، مبنى كلية الهندسة المعلوماتية، الطابق الثاني</li>
+                    <li><span class="fw-bold">المنظّم:</span> نادي SVU التقني</li>
+                    <li><span class="fw-bold">رقم التواصل:</span> +963 11 555 2400</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="d-grid gap-2">
+                <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D9%88%D8%B1%D8%B4%D8%A9%20%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B3%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9&dates=20260625T140000Z/20260625T170000Z&details=%D9%88%D8%B1%D8%B4%D8%A9%20%D8%B9%D9%85%D9%84%20%D8%AC%D8%A7%D9%85%D8%B9%D9%8A%D8%A9&location=%D8%AF%D9%85%D8%B4%D9%82" class="btn btn-primary fw-bold" target="_blank" rel="noopener noreferrer">أضف للتقويم</a>
+                <button type="button" class="btn btn-outline-secondary fw-bold" data-bs-toggle="modal" data-bs-target="#shareModal">شارك الفعالية</button>
+              </div>
+
+            
+            </aside>
+          </div>
+        </div>
+
+        <section class="section-padding pb-0">
+          <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-4">
+            <h2 class="h3 mb-0">فعاليات ذات صلة</h2>
+          </div>
+          <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            <div class="col event-card" aria-label="فعالية ذات صلة: ورشة تصميم واجهات">
+              <article class="card h-100 shadow-sm border-0">
+                <img src="assets/img/ورشة أدوات الدراسة الذكية.png" class="card-img-top" alt="فعالية ذات صلة 1">
+                <div class="card-body d-flex flex-column">
+                  <div class="mb-3"><span class="badge text-bg-primary">ورشة عمل</span></div>
+                  <h3 class="h5 card-title">ورشة كتابة السيرة الذاتية</h3>
+                  <p class="mb-2 text-muted-svu">📅 27 يونيو 2026 | 📍 أونلاين</p>
+                  <p class="card-text event-description">ورشة قصيرة تركز على كتابة سيرة ذاتية وأكاديمية احترافية مع تطبيق عملي مباشر.</p>
+                  <div class="mt-auto pt-2"><a href="event.html?event=study-tools-workshop" class="btn btn-outline-primary w-100 fw-bold">التفاصيل</a></div>
+                </div>
+              </article>
+            </div>
+
+            <div class="col event-card" aria-label="فعالية ذات صلة: جلسة لياقة صباحية">
+              <article class="card h-100 shadow-sm border-0">
+                <img src="assets/img/مسابقة حل المشكلات البرمجية.png" class="card-img-top" alt="فعالية ذات صلة 2">
+                <div class="card-body d-flex flex-column">
+                  <div class="mb-3"><span class="badge text-bg-success">مسابقة</span></div>
+                  <h3 class="h5 card-title">مسابقة مهارات العرض</h3>
+                  <p class="mb-2 text-muted-svu">📅 28 يونيو 2026 | 📍 دمشق</p>
+                  <p class="card-text event-description">مسابقة قصيرة تعزز مهارة تقديم الأفكار الأكاديمية أمام لجنة تقييم في زمن محدود.</p>
+                  <div class="mt-auto pt-2"><a href="event.html?event=programming-competition" class="btn btn-outline-primary w-100 fw-bold">التفاصيل</a></div>
+                </div>
+              </article>
+            </div>
+
+            <div class="col event-card" aria-label="فعالية ذات صلة: أمسية عزف طلابية">
+              <article class="card h-100 shadow-sm border-0">
+                <img src="assets/img/افتتاح مركز نفاذ جديد.png" class="card-img-top" alt="فعالية ذات صلة 3">
+                <div class="card-body d-flex flex-column">
+                  <div class="mb-3"><span class="badge text-bg-warning text-dark">افتتاح</span></div>
+                  <h3 class="h5 card-title">افتتاح مركز نفاذ في اللاذقية</h3>
+                  <p class="mb-2 text-muted-svu">📅 30 يونيو 2026 | 📍 اللاذقية</p>
+                  <p class="card-text event-description">دعوة لحضور افتتاح مركز نفاذ جديد يسهّل الخدمات الأكاديمية ويقرّب الجامعة من الطلاب.</p>
+                  <div class="mt-auto pt-2"><a href="event.html?event=new-access-center-damascus" class="btn btn-outline-primary w-100 fw-bold">التفاصيل</a></div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <section>
+        <h5 class="footer-title">معلومات الجامعة</h5>
+        <p class="mb-2">دليل فعاليات SVU منصة عربية تعرض الأنشطة الجامعية واللقاءات الثقافية والطلابية بشكل منظم وسهل التصفح.</p>
+        <a href="https://svuonline.org/ar" target="_blank" rel="noopener noreferrer" class="link-light fw-semibold">الموقع الرسمي للجامعة</a>
+      </section>
+
+      <section>
+        <h5 class="footer-title">روابط التواصل الاجتماعي</h5>
+        <ul class="footer-links flex-column align-items-start gap-2">
+          <li><a href="#" aria-label="Facebook">Facebook</a></li>
+          <li><a href="#" aria-label="Twitter X">Twitter/X</a></li>
+          <li><a href="#" aria-label="Instagram">Instagram</a></li>
+          <li><a href="#" aria-label="YouTube">YouTube</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h5 class="footer-title">تواصل سريع</h5>
+        <p class="mb-2">هل لديك فعالية ترغب بإضافتها؟ أرسل التفاصيل عبر صفحة التواصل وسنراجعها قريباً.</p>
+        <a href="contact.html" class="btn btn-warning fw-bold">اتصل بنا</a>
+      </section>
+
+      <div class="footer-bottom">
+        <p class="mb-0">© 2026 دليل فعاليات SVU</p>
+      </div>
+    </div>
+  </footer>
+<div class="modal fade" id="shareModal" tabindex="-1" aria-labelledby="shareModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="shareModalLabel">شارك الفعالية</h5>
+          <button type="button" class="btn-close ms-0 me-auto" data-bs-dismiss="modal" aria-label="إغلاق"></button>
+        </div>
+        <div class="modal-body d-grid gap-2">
+          <a class="btn btn-success fw-bold" data-share-url="whatsapp" href="#" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a class="btn btn-primary fw-bold" data-share-url="facebook" href="#" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <button id="copyLinkBtn" type="button" class="btn btn-outline-secondary fw-bold">نسخ الرابط</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <button id="scrollTopBtn" type="button" aria-label="العودة إلى الأعلى">↑</button>
+
+   
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-9ND8M4Y3Pp4Y9m2xK4gYJm1VnB6y3m6K2Z2Q0m3Q8g2Qm7d8Y7Q3D8m6S6Jm9G2G" crossorigin="anonymous"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
